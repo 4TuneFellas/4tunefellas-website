@@ -1,24 +1,24 @@
 {
-  "videos": [
-    {
-      "title": "Sex on Fire",
-      "subtitle": "Kings of Leon cover \u00b7 Live in Hong Kong",
-      "url": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Beggin'",
-      "subtitle": "Live rock cover \u00b7 Hong Kong",
-      "url": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Aeroplane",
-      "subtitle": "Red Hot Chili Peppers cover \u00b7 Live in Hong Kong",
-      "url": "",
-      "thumbnail": ""
-    }
-  ],
+"videos": [
+  {
+    "title": "Sex on Fire",
+    "subtitle": "Kings of Leon cover · Live in Hong Kong",
+    "url": "https://www.youtube.com/watch?v=9dgCWXYXzl8",
+    "thumbnail": "https://img.youtube.com/vi/9dgCWXYXzl8/hqdefault.jpg"
+  },
+  {
+    "title": "Beggin'",
+    "subtitle": "Live rock cover · Hong Kong",
+    "url": "https://www.youtube.com/watch?v=k3sRHec2XGI",
+    "thumbnail": "https://img.youtube.com/vi/k3sRHec2XGI/hqdefault.jpg"
+  },
+  {
+    "title": "Aeroplane",
+    "subtitle": "Red Hot Chili Peppers cover · Live in Hong Kong",
+    "url": "https://www.youtube.com/watch?v=HJUnxXSZXQk",
+    "thumbnail": "https://img.youtube.com/vi/HJUnxXSZXQk/hqdefault.jpg"
+  }
+],
   "shows": [],
   "news": [
     {
