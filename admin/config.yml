@@ -1,0 +1,42 @@
+# Decap admin requires GitHub OAuth authentication to be configured before use.
+# Replace the base_url below with your actual trusted OAuth gateway URL.
+backend:
+  name: github
+  repo: REPLACE_WITH_GITHUB_USERNAME/4tunefellas-website
+  branch: main
+  base_url: https://REPLACE-WITH-OAUTH-GATEWAY.example
+media_folder: assets/uploads
+public_folder: /assets/uploads
+collections:
+  - name: website
+    label: Website Content
+    files:
+      - label: Videos, Shows and News
+        name: content
+        file: content/site.json
+        format: json
+        fields:
+          - label: Videos
+            name: videos
+            widget: list
+            fields:
+              - {label: Song title, name: title, widget: string}
+              - {label: Subtitle, name: subtitle, widget: string, required: false}
+              - {label: YouTube URL, name: url, widget: string, required: false}
+              - {label: Thumbnail, name: thumbnail, widget: image, required: false}
+          - label: Concerts
+            name: shows
+            widget: list
+            fields:
+              - {label: Venue, name: venue, widget: string}
+              - {label: Date, name: date, widget: string}
+              - {label: Time, name: time, widget: string}
+              - {label: Location, name: location, widget: string}
+              - {label: Status, name: status, widget: string, required: false}
+          - label: News
+            name: news
+            widget: list
+            fields:
+              - {label: Date, name: date, widget: date, format: YYYY-MM-DD}
+              - {label: Headline, name: title, widget: string}
+              - {label: Summary, name: summary, widget: text}

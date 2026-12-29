@@ -1,0 +1,5 @@
+logo.png
+hero.jpg
+guitarist.jpg
+bassist.jpg
+drummer.jpg

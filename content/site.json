@@ -1,0 +1,30 @@
+{
+  "videos": [
+    {
+      "title": "Sex on Fire",
+      "subtitle": "Kings of Leon cover \u00b7 Live in Hong Kong",
+      "url": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Beggin'",
+      "subtitle": "Live rock cover \u00b7 Hong Kong",
+      "url": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Aeroplane",
+      "subtitle": "Red Hot Chili Peppers cover \u00b7 Live in Hong Kong",
+      "url": "",
+      "thumbnail": ""
+    }
+  ],
+  "shows": [],
+  "news": [
+    {
+      "date": "2026-12-29",
+      "title": "Welcome to 4Tune Fellas",
+      "summary": "Live rock covers from Hong Kong. Watch this space for gigs and new performances."
+    }
+  ]
+}
