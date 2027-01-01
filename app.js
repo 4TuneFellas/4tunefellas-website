@@ -175,7 +175,21 @@ async function load() {
           </small>
         </div>
 
-        <span>${escapeHtml(show.status || "LIVE SHOW")}</span>
+       <div class="gig-actions">
+  <span>${escapeHtml(show.status || "LIVE SHOW")}</span>
+
+  ${
+    show.videoUrl
+      ? `<a
+           href="${escapeHtml(show.videoUrl)}"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="gig-video">
+           ▶ ${escapeHtml(show.videoLabel || "WATCH CONCERT")} ↗
+         </a>`
+      : ""
+  }
+</div>
 
       </article>
     `).join("") ||
