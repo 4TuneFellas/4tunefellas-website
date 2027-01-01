@@ -93,9 +93,11 @@ async function load() {
 
           <div class="details">
 
+            <!--
             <h3>${escapeHtml(video.title)}</h3>
 
-            <p>${escapeHtml(video.subtitle)}</p>
+           <p>${escapeHtml(video.subtitle)}</p>
+           -->
 
             ${
               validId
