@@ -113,7 +113,7 @@ async function load() {
                     href="https://www.youtube.com/watch?v=${videoId}"
                     target="_blank"
                     rel="noopener">
-                    WATCH ON YOUTUBE ↗
+                    YOUTUBE ↗
                   </a>
                 `
                 : "<span>VIDEO COMING SOON</span>"
