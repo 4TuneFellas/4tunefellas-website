@@ -475,3 +475,22 @@ footer {
   .members {
     grid-template-columns: 1fr;
   }
+/* Concert video links */
+
+.gig-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.gig-video {
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.gig-video:hover {
+  color: white;
+}
