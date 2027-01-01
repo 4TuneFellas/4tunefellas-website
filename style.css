@@ -452,45 +452,84 @@ footer {
 /* ==========================================
    12. MOBILE RESPONSIVE DESIGN
 ========================================== */
-
+ 
 @media (max-width: 470px) {
-
+ 
   .brand {
     font-size: 17px;
   }
-
+ 
   .brand img {
     width: 160px;
     max-width: 100%;
   }
-
+ 
   nav a {
     font-size: 10px;
   }
-
+ 
   .hero h1 {
     font-size: clamp(56px, 15vw, 78px);
   }
-
+ 
   .members {
     grid-template-columns: 1fr;
   }
-/* Concert video links */
-
+ 
+  /* Mobile concert listings */
+ 
+  .gig {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 16px;
+    gap: 12px;
+  }
+ 
+  .gig strong {
+    display: block;
+    font-size: 20px;
+    line-height: 1.2;
+  }
+ 
+  .gig small {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 8px;
+  }
+ 
+  .gig-actions {
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+  }
+ 
+  .gig-video {
+    font-size: 11px;
+  }
+ 
+}
+ 
+ 
+/* ==========================================
+   13. CONCERT VIDEO LINKS
+   Applies to desktop and mobile
+========================================== */
+ 
 .gig-actions {
   display: flex;
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
 }
-
+ 
 .gig-video {
   color: var(--red);
   font-size: 12px;
   font-weight: 800;
   white-space: nowrap;
 }
-
+ 
 .gig-video:hover {
   color: white;
 }
+✅ What this fixes
